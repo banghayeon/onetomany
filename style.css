@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.typography {
+    position: relative;
+    width: 90vmin;
+    height: 90vmin;
+}
+
+.ray {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max-content;
+    height: 1vmin;
+    display: flex;
+    align-items: center;
+    gap: 0.5vmin;
+    list-style: none;
+    white-space: nowrap;
+    transform-origin: left center;
+    border-bottom: 0.3px solid black;
+}
+
+.ray li {
+    font-size: 0.8vmin;
+    line-height: 1;
+}
+
+.ray:nth-child(1) {
+    transform: rotate(-90deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(2) {
+    transform: rotate(-82deg);
+    padding-left: 5vmin;
+}
+
+.ray:nth-child(3) {
+    transform: rotate(-74deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(4) {
+    transform: rotate(-66deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(5) {
+    transform: rotate(-58deg);
+    padding-left: 8.5vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(6) {
+    transform: rotate(-50deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(7) {
+    transform: rotate(-42deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(8) {
+    transform: rotate(-34deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(9) {
+    transform: rotate(-26deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(10) {
+    transform: rotate(-18deg);
+    padding-left: 7vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(11) {
+    transform: rotate(-10deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(12) {
+    transform: rotate(-2deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(13) {
+    transform: rotate(6deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(14) {
+    transform: rotate(14deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(15) {
+    transform: rotate(22deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(16) {
+    transform: rotate(30deg);
+    padding-left: 7vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(17) {
+    transform: rotate(38deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(18) {
+    transform: rotate(46deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(19) {
+    transform: rotate(54deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(20) {
+    transform: rotate(62deg);
+    padding-left: 8.5vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(21) {
+    transform: rotate(70deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(22) {
+    transform: rotate(78deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(23) {
+    transform: rotate(86deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(24) {
+    transform: rotate(94deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(25) {
+    transform: rotate(102deg);
+    padding-left: 7vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(26) {
+    transform: rotate(110deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(27) {
+    transform: rotate(118deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(28) {
+    transform: rotate(126deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(29) {
+    transform: rotate(134deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(30) {
+    transform: rotate(142deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(31) {
+    transform: rotate(150deg);
+    padding-left: 7vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(32) {
+    transform: rotate(158deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(33) {
+    transform: rotate(166deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(34) {
+    transform: rotate(174deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(35) {
+    transform: rotate(182deg);
+    padding-left: 8.5vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(36) {
+    transform: rotate(190deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(37) {
+    transform: rotate(198deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(38) {
+    transform: rotate(206deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(39) {
+    transform: rotate(214deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(40) {
+    transform: rotate(222deg);
+    padding-left: 7vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(41) {
+    transform: rotate(230deg);
+    padding-left: 8.5vmin;
+}
+
+.ray:nth-child(42) {
+    transform: rotate(238deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.ray:nth-child(43) {
+    transform: rotate(246deg);
+    padding-left: 7vmin;
+}
+
+.ray:nth-child(44) {
+    transform: rotate(254deg);
+    padding-left: 8.5vmin;
+    border-bottom: 0.5px dashed black;
+}
+
+.ray:nth-child(45) {
+    transform: rotate(262deg);
+    padding-left: 10vmin;
+    border-bottom: 1px dotted black;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 4vmin;
+    height: 4vmin;
+    background-color: white;
+    border: 0.3px dotted black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translate(-50%, -50%);
+}
+
+.center p {
+    font-size: 0.8vmin;
+}
